@@ -4,6 +4,12 @@ An interactive web dashboard that turns **any CSV file** into explorable charts.
 
 Built for the **Synent Technologies Data Science Internship** (Task 4, Intermediate level).
 
+## Live Demo
+
+**Try the dashboard online: https://sakgozdee-csv-dashboard.streamlit.app**
+
+The app is deployed on Streamlit Community Cloud. It opens with the sample Netflix dataset, and you can upload your own CSV file at any time. (If the app has been idle, it may take a few seconds to wake up.)
+
 ## Problem Statement
 
 Data usually arrives as a CSV file, and exploring it normally means writing code each time. The goal of this task is to build a dashboard that lets a non-technical user:
@@ -87,7 +93,7 @@ The dashboard works on both test datasets without any code changes.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/gozdedileksak/synent-task4-csvdashboard-gozdedileksak.git
+git clone https://github.com/sakgozdee/synent-task4-csvdashboard-gozdedileksak.git
 cd synent-task4-csvdashboard-gozdedileksak
 
 # 2. Install the dependencies
@@ -112,7 +118,7 @@ synent-task4-csvdashboard-gozdedileksak/
 
 ## Tech Stack
 
-Python, Streamlit, pandas, Plotly Express
+Python, Streamlit, Pandas, Plotly Express
 
 ## Limitations and Future Work
 
